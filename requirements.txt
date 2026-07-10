@@ -1,0 +1,10 @@
+streamlit
+databricks-sql-connector
+databricks-sdk
+PyMuPDF
+python-docx
+python-pptx
+pandas
+numpy
+scikit-learn
+mlflow
