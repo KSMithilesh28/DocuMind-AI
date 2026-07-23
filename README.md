@@ -52,7 +52,7 @@ Install the required dependencies:
 Run the Streamlit application:
 
     streamlit run app.py
-
+    
 ## Deployment
 
 The application is deployed using Databricks Apps.
