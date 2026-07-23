@@ -2,7 +2,7 @@
 
 DocuMind AI is an AI-powered document intelligence application that enables users to upload documents, automatically process their content, and interact with them through a conversational interface.
 
-The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant document context and generate context-aware answers to user questions.
+The system uses Retrieval-Augmented Generation (RAG) to retrieve relevant document context and generate context-aware answers to user questions. 
 
 ## Features
 
