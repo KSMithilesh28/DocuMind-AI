@@ -1,4 +1,4 @@
-# DocuMind AI – Intelligent Document RAG Assistant
+# DocuMind AI – Intelligent Document Assistant
 
 DocuMind AI is an AI-powered document intelligence application that enables users to upload documents, automatically process their content, and interact with them through a conversational interface.
 
